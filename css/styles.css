@@ -96,6 +96,9 @@ img{
         margin-top: 15rem;
     }
 }
+.barra{
+    padding: 4rem;
+}
 
 @media (min-width: 768px){
     .barra{
@@ -209,4 +212,29 @@ img{
 .widget-curso__label,
 .widget-curso__info{
     font-size: 2rem;
+}
+
+
+.footer{
+    background-color: var(--negro);
+    padding-bottom: 3rem;
+    margin-top: 4rem;
+}
+
+
+
+
+/** Sobre Nosotros**/
+
+
+@media (min-width: 768px){
+    .sobre-nosotros{
+        display: flex;
+        justify-content: space-between;
+    }
+    .sobre-nosotros__texto,
+    .sobre-nosotros__imagen{
+        flex-basis: calc(50% - 1rem);
+    }
+    
 }
